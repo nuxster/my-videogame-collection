@@ -11,12 +11,14 @@
 |   [+]  | Atomic Heart                               | Sealed    | NONE          | ![cover](./covers/XBox_One_Series/53b04798bcc28c2c47f4bd966a840e58.jpg) |
 
 ### C
-| Status | The names of the games    | Condition | Serial number | Covers                                                           |
-|:------:|:--------------------------|:---------:|:-------------:|:----------------------------------------------------------------:|
-|   [x]  | Cyberpunk 2077            | Sealed    | 920 06155     | ![cover](./covers/XBox_One_Series/920_06155.jpg)                 |
-|   [x]  | Cyberpunk 2077: UE        | Sealed    | 676 41696     | ![cover](./covers/XBox_One_Series/676_41696.jpg)                 |
-|   [ ]  | Cygni: All Guns Blazing   |           |               |                                                                  |
-|   [+]  | Crysis Remastered Trilogy | Sealed    | NONE          | ![cover](./covers/XBox_One_Series/CRYSIS_REMASTERED_TRILOGY.jpg) |
+| Status | The names of the games      | Condition | Serial number | Covers                                                           |
+|:------:|:----------------------------|:---------:|:-------------:|:----------------------------------------------------------------:|
+|   [x]  | Commandos: Origins DE       | Sealed    | 836 3805      | ![cover](./covers/XBox_One_Series/836_3805.jpg)                  |
+|   [x]  | Commandos 2 & 3 Double Pack | Sealed    | 836 3188      | ![cover](./covers/XBox_One_Series/836_3188.jpg)                  |
+|   [x]  | Cyberpunk 2077              | Sealed    | 920 06155     | ![cover](./covers/XBox_One_Series/920_06155.jpg)                 |
+|   [x]  | Cyberpunk 2077: UE          | Sealed    | 676 41696     | ![cover](./covers/XBox_One_Series/676_41696.jpg)                 |
+|   [ ]  | Cygni: All Guns Blazing     |           |               |                                                                  |
+|   [+]  | Crysis Remastered Trilogy   | Sealed    | NONE          | ![cover](./covers/XBox_One_Series/CRYSIS_REMASTERED_TRILOGY.jpg) |
  
 ### D
 | Status | The names of the games              | Condition | Serial number | Covers                                                                  |
